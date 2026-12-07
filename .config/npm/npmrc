@@ -1,0 +1,15 @@
+# Use the NPM token which is set as an environment variable elsewhere, so that
+# _this_ file can publicly tracked with my other dotfiles.
+#
+# https://stackoverflow.com/a/61666885/715866
+//registry.npmjs.org/:_authToken=${NPM_TOKEN}
+
+# Do not pollute the home folder.
+#
+# See also:
+#   - $XDG_CONFIG_HOME/profile/init/clean-home-directory.sh
+#   - https://wiki.archlinux.org/title/XDG_Base_Directory
+prefix=${XDG_DATA_HOME}/npm
+cache=${XDG_CACHE_HOME}/npm
+init-module=${XDG_CONFIG_HOME}/npm/config/npm-init.js
+logs-dir=${XDG_STATE_HOME}/npm/logs
