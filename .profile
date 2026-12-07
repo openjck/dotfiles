@@ -13,15 +13,17 @@
 #
 # However, that would be a catch-22; how could we source that file if
 # $XDG_CONFIG_HOME were not set!?
-export XDG_CONFIG_HOME="$HOME/.config"
 export XDG_CACHE_HOME="$HOME/.cache"
+export XDG_CONFIG_HOME="$HOME/.config"
 export XDG_DATA_HOME="$HOME/.local/share"
+export XDG_STATE_HOME="$HOME/.local/state"
 
 # Source all POSIX sh utilities so that they can be used in this file and files
 # that are sourced from this file.
 . "$XDG_CONFIG_HOME/sh/bootstrap/source_utils.sh"
 
 # Source configurations.
+. "$XDG_CONFIG_HOME/profile/init/clean-home-directory.sh"
 . "$XDG_CONFIG_HOME/profile/init/environment-variables.sh"
 . "$XDG_CONFIG_HOME/profile/init/nvm.sh"
 . "$XDG_CONFIG_HOME/profile/init/path.sh"
