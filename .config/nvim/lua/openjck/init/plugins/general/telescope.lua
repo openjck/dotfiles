@@ -7,14 +7,22 @@
 -- it's just more fun! I had been wanting to use telescope for a while.
 MiniDeps.add({
   source = 'nvim-telescope/telescope.nvim',
-  checkout = '0.1.x',
   depends = {
+    -- Recommended
+    'BurntSushi/ripgrep',
+    'sharkdp/fd',
+
+    -- Strongly recommended
+    {
+      source = 'nvim-telescope/telescope-fzf-native.nvim',
+      hooks = {
+        post_checkout = function(context)
+          vim.cmd('cd ' .. context.path .. ' && make')
+        end
+      },
+    },
+
+    -- Required
     'nvim-lua/plenary.nvim',
-    'nvim-treesitter/nvim-treesitter',
-  },
-  hooks = {
-    post_checkout = function()
-      vim.cmd('TSInstall lua')
-    end
   },
 })
