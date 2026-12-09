@@ -1,7 +1,6 @@
 [user]
   name = John Karahalis
   email = john@johnkarahalis.com
-  signingkey = 357D0C1B6454146A
 
 [core]
   # Take case into consideration even on systems that do not normally take case
