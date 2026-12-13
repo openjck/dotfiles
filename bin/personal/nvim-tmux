@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+
+# Open Neovim in a new tmux session, closing the terminal when Neovim exits.
+#
+# My custom tmux config sets `detach-on-destroy off` globally, so a destroyed
+# session switches its client to another session instead of detaching. That
+# would make this window show some other session after Neovim quits. To avoid
+# that, this script sets `detach-on-destroy on` for the new session only.
+#
+# This script is used by the following desktop entry:
+#
+#   ~/.local/share/applications/nvim-tmux.desktop
+
+exec tmux new-session nvim "$@" \; set-option detach-on-destroy on
