@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=Neovim
-Exec=gnome-terminal -- nvim-in-tmux %F
+Exec=gnome-terminal -- nvim-tmux %F
 Icon=text-x-generic
 Terminal=false
 Categories=Utility;TextEditor;
