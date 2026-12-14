@@ -6,19 +6,23 @@
 # recipes below but it is _not_ exported to the shell that runs "just".
 export PYRIGHT_PYTHON_FORCE_VERSION := "latest"
 
+[doc('List available tasks.')]
 default:
   @just --list
 
+[doc('Format Python code.')]
 format:
   uv run isort .
   uv run black .
 
+[doc('Lint Python code.')]
 lint:
   uv run isort --check .
   uv run black --check .
   uv run pyright .
   uv run flake8 .
 
+[doc('Remove all generated, non-essential Python files.')]
 clean:
   # https://stackoverflow.com/a/41386937/715866
   find . -type f -name '*.py[co]' -delete -o -type d -name __pycache__ -delete
