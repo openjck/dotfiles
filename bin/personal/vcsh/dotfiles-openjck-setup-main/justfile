@@ -6,6 +6,9 @@
 # recipes below but it is _not_ exported to the shell that runs "just".
 export PYRIGHT_PYTHON_FORCE_VERSION := "latest"
 
+default:
+  @just --list
+
 format:
   uv run isort .
   uv run black .

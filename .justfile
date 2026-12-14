@@ -7,6 +7,9 @@ sh-paths := (
   config_directory() / 'sh'
 )
 
+default:
+  @just --list
+
 lint: sh-lint
 
 format: sh-format
