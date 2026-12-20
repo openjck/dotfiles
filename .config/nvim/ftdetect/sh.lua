@@ -7,14 +7,14 @@
 --
 -- [1] https://blog.afoolishmanifesto.com/posts/content-based-filetype-detection-in-vim/
 -- [2] Run ":help new-filetype" and scroll to part B.
-vim.api.nvim_create_autocmd({'BufNewFile', 'BufRead'}, {
-    callback = function()
-      local first_line = vim.fn.getline(1)
-      if first_line:find('^# shellcheck') then
-        -- Part B of the new-filetype documentation recommends using
-        -- "setfiletype" rather than "set filetype" here because setfiletype
-        -- only sets a filetype if a filetype was not already set.
-        vim.cmd('setfiletype sh')
-      end
-    end,
+vim.api.nvim_create_autocmd({ "BufNewFile", "BufRead" }, {
+  callback = function()
+    local first_line = vim.fn.getline(1)
+    if first_line:find("^# shellcheck") then
+      -- Part B of the new-filetype documentation recommends using
+      -- "setfiletype" rather than "set filetype" here because setfiletype
+      -- only sets a filetype if a filetype was not already set.
+      vim.cmd("setfiletype sh")
+    end
+  end,
 })

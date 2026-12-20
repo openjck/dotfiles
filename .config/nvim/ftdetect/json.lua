@@ -1,6 +1,6 @@
-vim.api.nvim_create_autocmd({'BufNewFile', 'BufRead'}, {
-  pattern = '.parcelrc',
+vim.api.nvim_create_autocmd({ "BufNewFile", "BufRead" }, {
+  pattern = ".parcelrc",
   callback = function()
-    vim.bo.filetype = 'json'
+    vim.bo.filetype = "json"
   end,
 })
