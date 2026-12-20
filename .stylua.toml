@@ -1,0 +1,27 @@
+# This file **does** belong here.
+#
+# It might be tempting to rename this file to the following:
+#
+#   $XDG_CONFIG_HOME/stylua/stylua.toml
+#
+# However, this file is the stylua configuration file for the _dotfiles_
+# project, not my personal stylua configuration file. Therefore, it belongs at
+# the root of the project, which is the home directory.
+#
+# Some day, I may _also_ want to have a personal stylua configuration file with
+# the following name:
+#
+#   $XDG_CONFIG_HOME/stylua/stylua.toml
+#
+# That file would set the stylua configuration elsewhere, as long as `stylua`
+# were not called from the home directory and as long as
+# `--search-parent-directories` were not used.
+#
+# https://github.com/JohnnyMorganz/StyLua#finding-the-configuration
+
+column_width = 80
+indent_type = "Spaces"
+indent_width = 2
+
+[sort_requires]
+enabled = true

@@ -7,15 +7,19 @@ sh-paths := (
   config_directory() / 'sh'
 )
 
+lua-paths := (
+  config_directory() / 'nvim'
+)
+
 [doc('List available tasks.')]
 default:
   @just --list
 
 [doc('Lint all supported dotfiles.')]
-lint: sh-lint
+lint: sh-lint lua-lint
 
 [doc('Format all supported dotfiles.')]
-format: sh-format
+format: sh-format lua-format
 
 [doc('Lint shell-related dotfiles.')]
 sh-lint:
@@ -25,3 +29,11 @@ sh-lint:
 [doc('Format shell-related dotfiles.')]
 sh-format:
   shfmt --write --list ${SHFMT_FORMATTING_FLAGS} {{sh-paths}}
+
+[doc('Lint Lua files.')]
+lua-lint:
+  stylua --allow-hidden --check {{lua-paths}}
+
+[doc('Format Lua files.')]
+lua-format:
+  stylua --allow-hidden {{lua-paths}}

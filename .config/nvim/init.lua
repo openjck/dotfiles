@@ -1,1 +1,1 @@
-require('openjck.init')
+require("openjck.init")

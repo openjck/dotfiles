@@ -2,4 +2,4 @@
 -- configuration is misbehaving.
 vim.opt.wrap = false
 vim.opt.number = true
-vim.cmd.colorscheme('torte')
+vim.cmd.colorscheme("torte")
