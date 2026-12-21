@@ -4,9 +4,11 @@ pleasure in crafting small, useful, beautiful tools with great love and care and
 with great attention to detail. I'm sharing these things for the benefit of
 others, and I sincerely hope others find them useful.
 
-My shell scripts and other custom commands are well-documented, and readers may
-also be interested in my methods of organization, my Bash configuration, my
-Neovim configuration, my tmux configuration, and my Git configuration, among
+My [shell scripts](./bin) and [other custom
+commands](.config/bash/init/functions) are well-documented, and readers may also
+be interested in my methods of organization, my [Bash
+configuration](.config/bash), my [Neovim configuration](.config/nvim), my [tmux
+configuration](.config/tmux), and my [Git configuration](.config/git), among
 other things.
 
 ## Tools that others may find useful
