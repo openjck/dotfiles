@@ -3,4 +3,4 @@
 -- that works similarly and is maintained as of the time of this writing.
 --
 -- https://github.com/webdevel/tabulous
-MiniDeps.add('mkitt/tabline.vim')
+MiniDeps.add("mkitt/tabline.vim")

@@ -6,23 +6,23 @@
 -- comprehensive set of pickers it provides (run :Telescope to see them), and
 -- it's just more fun! I had been wanting to use telescope for a while.
 MiniDeps.add({
-  source = 'nvim-telescope/telescope.nvim',
+  source = "nvim-telescope/telescope.nvim",
   depends = {
     -- Recommended
-    'BurntSushi/ripgrep',
-    'sharkdp/fd',
+    "BurntSushi/ripgrep",
+    "sharkdp/fd",
 
     -- Strongly recommended
     {
-      source = 'nvim-telescope/telescope-fzf-native.nvim',
+      source = "nvim-telescope/telescope-fzf-native.nvim",
       hooks = {
         post_checkout = function(context)
-          vim.cmd('cd ' .. context.path .. ' && make')
-        end
+          vim.cmd("cd " .. context.path .. " && make")
+        end,
       },
     },
 
     -- Required
-    'nvim-lua/plenary.nvim',
+    "nvim-lua/plenary.nvim",
   },
 })

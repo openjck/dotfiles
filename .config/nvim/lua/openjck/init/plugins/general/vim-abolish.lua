@@ -1,1 +1,1 @@
-MiniDeps.add('tpope/vim-abolish')
+MiniDeps.add("tpope/vim-abolish")

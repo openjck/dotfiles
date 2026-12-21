@@ -3,4 +3,4 @@
 --
 -- The keybindings in tpope/vim-surround are a bit more unusual and a bit more
 -- difficult to remember, but they don't shadow "s".
-MiniDeps.add('tpope/vim-surround')
+MiniDeps.add("tpope/vim-surround")

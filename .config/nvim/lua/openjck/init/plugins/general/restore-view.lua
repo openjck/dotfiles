@@ -2,4 +2,4 @@
 -- when the file is opened again. It saves and restores some other stuff, too,
 -- like cursor position, as well as anything else specified in viewoptions, but
 -- I don't care about those, and that's not why I use it.
-MiniDeps.add('vim-scripts/restore_view.vim')
+MiniDeps.add("vim-scripts/restore_view.vim")

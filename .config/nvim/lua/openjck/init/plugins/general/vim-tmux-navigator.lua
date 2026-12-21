@@ -1,1 +1,1 @@
-MiniDeps.add('christoomey/vim-tmux-navigator')
+MiniDeps.add("christoomey/vim-tmux-navigator")

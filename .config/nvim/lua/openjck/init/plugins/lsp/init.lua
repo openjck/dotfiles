@@ -1,6 +1,6 @@
-MiniDeps.add('neovim/nvim-lspconfig')
-MiniDeps.add('williamboman/mason.nvim')
-MiniDeps.add('williamboman/mason-lspconfig.nvim')
+MiniDeps.add("neovim/nvim-lspconfig")
+MiniDeps.add("williamboman/mason.nvim")
+MiniDeps.add("williamboman/mason-lspconfig.nvim")
 
 -- This is a bit confusing, but it has the desired effect: I'm able to install
 -- LSPs with mason, and they are automatically enabled for appropriate file
@@ -47,9 +47,9 @@ MiniDeps.add('williamboman/mason-lspconfig.nvim')
 -- but it's probably not worth it. Everything needs to happen in a very specific
 -- order.
 
-local mason = require('mason')
-local mason_lspconfig = require('mason-lspconfig')
-local lspconfig = require('lspconfig')
+local lspconfig = require("lspconfig")
+local mason = require("mason")
+local mason_lspconfig = require("mason-lspconfig")
 
 mason.setup()
 
@@ -64,9 +64,9 @@ mason_lspconfig.setup({
   --
   --   - prettierd
   ensure_installed = {
-    'bashls',
-    'eslint',
-    'lua_ls',
-    'ts_ls',
+    "bashls",
+    "eslint",
+    "lua_ls",
+    "ts_ls",
   },
 })

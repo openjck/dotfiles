@@ -1,10 +1,10 @@
 MiniDeps.add({
-  source = 'NeogitOrg/neogit',
+  source = "NeogitOrg/neogit",
   depends = {
-    'nvim-lua/plenary.nvim',
-    'sindrets/diffview.nvim',
-    'nvim-telescope/telescope.nvim',
+    "nvim-lua/plenary.nvim",
+    "sindrets/diffview.nvim",
+    "nvim-telescope/telescope.nvim",
   },
 })
 
-require('neogit').setup()
+require("neogit").setup()

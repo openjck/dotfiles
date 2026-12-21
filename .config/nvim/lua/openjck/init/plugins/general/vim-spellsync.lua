@@ -1,1 +1,1 @@
-MiniDeps.add('micarmst/vim-spellsync')
+MiniDeps.add("micarmst/vim-spellsync")

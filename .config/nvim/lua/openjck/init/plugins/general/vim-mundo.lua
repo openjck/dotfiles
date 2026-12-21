@@ -3,4 +3,4 @@
 -- to see what changed at a given point.
 --
 -- [1] https://github.com/mbbill/undotree
-MiniDeps.add('simnalamburt/vim-mundo')
+MiniDeps.add("simnalamburt/vim-mundo")

@@ -1,1 +1,1 @@
-MiniDeps.add('alvan/vim-closetag')
+MiniDeps.add("alvan/vim-closetag")
