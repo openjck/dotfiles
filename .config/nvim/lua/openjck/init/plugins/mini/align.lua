@@ -1,3 +1,3 @@
-local align = require('mini.align')
+local align = require("mini.align")
 
 align.setup()

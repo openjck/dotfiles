@@ -1,3 +1,3 @@
-local indentscope = require('mini.indentscope')
+local indentscope = require("mini.indentscope")
 
 indentscope.setup()

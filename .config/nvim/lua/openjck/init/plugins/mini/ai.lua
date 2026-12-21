@@ -1,4 +1,4 @@
-local ai = require('mini.ai')
+local ai = require("mini.ai")
 
 ai.setup({
   custom_textobjects = {
@@ -17,15 +17,14 @@ ai.setup({
       }
 
       local to = {
-        line = vim.fn.line('$'),
-        col = math.max(vim.fn.getline('$'):len(), 1)
+        line = vim.fn.line("$"),
+        col = math.max(vim.fn.getline("$"):len(), 1),
       }
 
       return {
         from = from,
-        to = to
+        to = to,
       }
-    end
-  }
-
+    end,
+  },
 })

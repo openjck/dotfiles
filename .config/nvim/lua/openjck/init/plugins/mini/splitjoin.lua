@@ -1,3 +1,3 @@
-local splitjoin = require('mini.splitjoin')
+local splitjoin = require("mini.splitjoin")
 
 splitjoin.setup()

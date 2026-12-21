@@ -1,3 +1,3 @@
-local comment = require('mini.comment')
+local comment = require("mini.comment")
 
 comment.setup()

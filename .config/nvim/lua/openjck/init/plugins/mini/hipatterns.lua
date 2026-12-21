@@ -1,7 +1,7 @@
-local hipatterns = require('mini.hipatterns')
+local hipatterns = require("mini.hipatterns")
 
 function unbusted(busted_string)
-  return busted_string:gsub('<busted>', '')
+  return busted_string:gsub("<busted>", "")
 end
 
 -- This configuration is based on an example configuration published in the
@@ -30,23 +30,23 @@ hipatterns.setup({
     -- this) is a keyword I often use to mark work in progress that should be
     -- modified before a pull request / merge request is opened.
     im_portant = {
-      pattern = unbusted('%f[%w_]()IM<busted>PORTANT()%f[^%w_]'),
-      group = 'MiniHipatternsFixme',
+      pattern = unbusted("%f[%w_]()IM<busted>PORTANT()%f[^%w_]"),
+      group = "MiniHipatternsFixme",
     },
 
     fix_me = {
-      pattern = unbusted('%f[%w_]()FIX<busted>ME()%f[%w_]'),
-      group = 'MiniHipatternsFixme',
+      pattern = unbusted("%f[%w_]()FIX<busted>ME()%f[%w_]"),
+      group = "MiniHipatternsFixme",
     },
 
     to_do = {
-      pattern = unbusted('%f[%w_]()TO<busted>DO()%f[%w_]'),
-      group = 'MiniHipatternsTodo',
+      pattern = unbusted("%f[%w_]()TO<busted>DO()%f[%w_]"),
+      group = "MiniHipatternsTodo",
     },
 
     in_prog = {
-      pattern = unbusted('%f[%w_]()IN<busted>PROG()%f[%w_]'),
-      group = 'MiniHipatternsHack',
+      pattern = unbusted("%f[%w_]()IN<busted>PROG()%f[%w_]"),
+      group = "MiniHipatternsHack",
     },
 
     -- Highlight hex color strings (`#rrggbb`) using that color.

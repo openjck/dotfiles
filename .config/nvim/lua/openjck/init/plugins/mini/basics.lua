@@ -1,4 +1,4 @@
-local basics = require('mini.basics')
+local basics = require("mini.basics")
 
 basics.setup({
   mappings = {
@@ -9,5 +9,5 @@ basics.setup({
     -- vim-tmux-navigator is still needed because it allows moving _between_
     -- Neovim and tmux with those keystrokes.
     windows = true,
-  }
+  },
 })

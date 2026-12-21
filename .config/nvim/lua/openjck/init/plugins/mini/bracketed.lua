@@ -1,3 +1,3 @@
-local bracketed = require('mini.bracketed')
+local bracketed = require("mini.bracketed")
 
 bracketed.setup()

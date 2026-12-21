@@ -1,3 +1,3 @@
-local animate = require('mini.animate')
+local animate = require("mini.animate")
 
 animate.setup()

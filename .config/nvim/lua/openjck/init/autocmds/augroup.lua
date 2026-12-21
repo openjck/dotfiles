@@ -24,4 +24,4 @@
 -- That's how I first learned about the importance of doing this. At the time of
 -- this writing, vint doesn't support Lua-based Neovim configuration files (nor
 -- would it really make sense to), but this is still an important thing to do.
-vim.api.nvim_create_augroup('init', { clear = true })
+vim.api.nvim_create_augroup("init", { clear = true })

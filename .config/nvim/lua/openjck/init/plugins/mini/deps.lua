@@ -1,3 +1,3 @@
-local deps = require('mini.deps')
+local deps = require("mini.deps")
 
 deps.setup()
