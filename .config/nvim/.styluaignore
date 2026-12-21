@@ -1,3 +1,4 @@
 # stylua is being gradually adopted for these configuration files. The following
 # directories are intentionally not being formatted yet.
-lua/
+lua/openjck/entities
+lua/openjck/init

@@ -1,6 +1,6 @@
-local enum = require('openjck.utils.enum')
+local enum = require("openjck.utils.enum")
 
 return enum({
   "Horizontal",
   "Vertical",
-});
+})
