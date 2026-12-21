@@ -6,4 +6,4 @@
 -- 30 seems to work well for vertical scrolling. I don't know if 30 works well
 -- for horizontal scrolling, but it's the value I'm using for now. I don't have
 -- a mouse which supports vertical scrolling to test it out on.
-vim.opt.mousescroll = 'ver:30,hor:30'
+vim.opt.mousescroll = "ver:30,hor:30"

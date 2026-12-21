@@ -1,14 +1,21 @@
+-- stylua: ignore
+--
+-- Do not format this file with stylua because this code comes verbatim from the
+-- mini.nvim repo, and formatting would make diffs of future changes more
+-- difficult to read.
+
 -- Install mini.nvim from its stable branch.
 --
 -- https://github.com/echasnovski/mini.nvim?tab=readme-ov-file#installation
 local path_package = vim.fn.stdpath('data') .. '/site'
 local mini_path = path_package .. '/pack/deps/start/mini.nvim'
-if not vim.loop.fs_stat(mini_path) then
-  vim.cmd('echo "Installing mini.nvim..." | redraw')
+if not vim.uv.fs_stat(mini_path) then
+  vim.cmd('echo "Installing `mini.nvim`" | redraw')
   local clone_cmd = {
     'git', 'clone', '--filter=blob:none', '--branch', 'stable',
-    'https://github.com/echasnovski/mini.nvim', mini_path
+    'https://github.com/nvim-mini/mini.nvim', mini_path
   }
   vim.fn.system(clone_cmd)
   vim.cmd('packadd mini.nvim | helptags ALL')
+  vim.cmd('echo "Installed `mini.nvim`" | redraw')
 end

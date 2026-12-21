@@ -29,7 +29,7 @@ vim.opt.fixendofline = false
 -- using CTRL-X on the number "0" has no effect. I'll happily take that
 -- trade-off because I find working with a positive number that's preceded by
 -- a dash is more common than working with a number that's actually negative.
-vim.opt.nrformats:append('unsigned')
+vim.opt.nrformats:append("unsigned")
 
 -- For all file types:
 --
@@ -52,9 +52,9 @@ vim.opt.nrformats:append('unsigned')
 --
 -- I can achieve that by putting these same lines in a file named
 -- after/ftplugin/<filetype>.lua file.
-vim.opt.formatoptions:append('cro')
+vim.opt.formatoptions:append("cro")
 
 -- When opening a file that was previously opened and mkview (see ":h mkview")
 -- or the restore_view.vim plugin is used, do not automatically restore cursor
 -- position.
-vim.opt.viewoptions:remove('cursor')
+vim.opt.viewoptions:remove("cursor")

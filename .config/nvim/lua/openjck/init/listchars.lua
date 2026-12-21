@@ -6,8 +6,8 @@
 --
 -- https://www.reddit.com/r/vim/comments/4hoa6e/what_do_you_use_for_your_listchars/
 vim.opt.list = true
-vim.opt.listchars:append({ tab = '▸-' })
-vim.opt.listchars:append({ trail = '█' })
-vim.opt.listchars:append({ extends = '⟩' })
-vim.opt.listchars:append({ precedes = '⟨' })
-vim.opt.listchars:append({ nbsp = '␣' })
+vim.opt.listchars:append({ tab = "▸-" })
+vim.opt.listchars:append({ trail = "█" })
+vim.opt.listchars:append({ extends = "⟩" })
+vim.opt.listchars:append({ precedes = "⟨" })
+vim.opt.listchars:append({ nbsp = "␣" })
