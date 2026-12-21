@@ -48,6 +48,7 @@
     dfs = diff --staged
   dt = difftool
     dts = difftool --staged
+  ff = merge --ff-only
   lsf = ls-files
   mt = mergetool
   st = status
