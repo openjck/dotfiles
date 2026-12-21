@@ -3,4 +3,3 @@
 # a bit more thought (e.g., they have intentionally odd indentation) .
 lua/openjck/init/commands.lua
 lua/openjck/init/leader.lua
-lua/openjck/init/plugins/mini/clue.lua
