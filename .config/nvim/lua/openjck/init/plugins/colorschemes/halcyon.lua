@@ -1,1 +1,1 @@
-MiniDeps.add('kwsp/halcyon-neovim')
+MiniDeps.add("kwsp/halcyon-neovim")

@@ -1,1 +1,1 @@
-MiniDeps.add('EdenEast/nightfox.nvim')
+MiniDeps.add("EdenEast/nightfox.nvim")

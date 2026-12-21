@@ -1,1 +1,1 @@
-MiniDeps.add('folke/tokyonight.nvim')
+MiniDeps.add("folke/tokyonight.nvim")
