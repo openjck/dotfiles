@@ -1,4 +1,0 @@
-# stylua is being gradually adopted for Neovim configuration files. The
-# following files are intentionally not being formatted yet because they require
-# a bit more thought (e.g., they have intentionally odd indentation) .
-lua/openjck/init/leader.lua

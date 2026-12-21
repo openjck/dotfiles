@@ -1,5 +1,5 @@
-local telescopeBuiltin = require('telescope.builtin')
-local telescopeCustom = require('openjck.entities.telescope')
+local telescopeBuiltin = require("telescope.builtin")
+local telescopeCustom = require("openjck.entities.telescope")
 
 -- Some general notes:
 --
@@ -28,15 +28,10 @@ local telescopeCustom = require('openjck.entities.telescope')
 local function leader_map(modes, keys, action, description, remap)
   remap = remap or false
 
-  vim.keymap.set(
-    modes,
-    string.format('<Leader>%s', keys),
-    action,
-    {
-      desc = description,
-      remap = remap,
-    }
-  )
+  vim.keymap.set(modes, string.format("<Leader>%s", keys), action, {
+    desc = description,
+    remap = remap,
+  })
 end
 
 ----------------------------
@@ -46,37 +41,37 @@ end
 -- In these maps, "Reconfigure" is run first to ensure mini.deps picks up on the
 -- latest plugin configuration before acting on plugins.
 
-leader_map('n', 'dc', '<Cmd>Reconfigure <Bar> DepsClean!<CR>', 'Clean')
-leader_map('n', 'du', '<Cmd>Reconfigure <Bar> DepsUpdate!<CR>', 'Update')
+leader_map("n", "dc", "<Cmd>Reconfigure <Bar> DepsClean!<CR>", "Clean")
+leader_map("n", "du", "<Cmd>Reconfigure <Bar> DepsUpdate!<CR>", "Update")
 
 ------------------------
 -- Edit (as in :edit) --
 ------------------------
 
-leader_map('n', 'en', vim.cmd.next, 'Next')
-leader_map('n', 'ep', vim.cmd.previous, 'Previous')
+leader_map("n", "en", vim.cmd.next, "Next")
+leader_map("n", "ep", vim.cmd.previous, "Previous")
 
 ----------
 -- Find --
 ----------
 
-leader_map('n', 'fd', telescopeCustom.dotfiles, 'Dotfiles')
-leader_map('n', 'fh', telescopeBuiltin.help_tags, 'Help')
-leader_map('n', 'fk', telescopeBuiltin.keymaps, 'Keymaps')
-leader_map('n', 'fs', telescopeBuiltin.planets, 'Solar system')
+leader_map("n", "fd", telescopeCustom.dotfiles, "Dotfiles")
+leader_map("n", "fh", telescopeBuiltin.help_tags, "Help")
+leader_map("n", "fk", telescopeBuiltin.keymaps, "Keymaps")
+leader_map("n", "fs", telescopeBuiltin.planets, "Solar system")
 
 leader_map(
-  'n',
-  'fc',
+  "n",
+  "fc",
   telescopeCustom.find_files_including_hidden,
-  'Current working directory files'
+  "Current working directory files"
 )
 
 leader_map(
-  'n',
-  'fp',
+  "n",
+  "fp",
   telescopeCustom.git_files_including_untracked,
-  'Project files'
+  "Project files"
 )
 
 --------
@@ -92,94 +87,94 @@ leader_map(
 -- implement this method. Neovim suggests using vim.lsp.buf.definition() (see
 -- below) in those cases.
 leader_map(
-  'n',
-  'gc',
-  '<Cmd>tab split | lua vim.lsp.buf.declaration()<CR>',
-  'De(c)laration'
+  "n",
+  "gc",
+  "<Cmd>tab split | lua vim.lsp.buf.declaration()<CR>",
+  "De(c)laration"
 )
 
 leader_map(
-  'n',
-  'gd',
-  '<Cmd>tab split | lua vim.lsp.buf.definition()<CR>',
-  'Definition'
+  "n",
+  "gd",
+  "<Cmd>tab split | lua vim.lsp.buf.definition()<CR>",
+  "Definition"
 )
 
 leader_map(
-  'n',
-  'gt',
-  '<Cmd>tab split | lua vim.lsp.buf.type_definition()<CR>',
-  'Type'
+  "n",
+  "gt",
+  "<Cmd>tab split | lua vim.lsp.buf.type_definition()<CR>",
+  "Type"
 )
 
 -- Set up mappings for going to issues (e.g., linter issues and other diagnostic
 -- issues).
-leader_map('n', 'gin', vim.diagnostic.goto_next, 'Next')
-leader_map('n', 'gip', vim.diagnostic.goto_prev, 'Previous')
+leader_map("n", "gin", vim.diagnostic.goto_next, "Next")
+leader_map("n", "gip", vim.diagnostic.goto_prev, "Previous")
 
 ----------
 -- Hide --
 ----------
 
-leader_map('n', 'hh', vim.cmd.nohlsearch, 'Highlights')
+leader_map("n", "hh", vim.cmd.nohlsearch, "Highlights")
 
 ------------
 -- Modify --
 ------------
 
-leader_map('n', 'mf', vim.lsp.buf.format, 'Format')
-leader_map('n', 'mr', vim.lsp.buf.rename, 'Rename')
-leader_map('n', 'ms', vim.lsp.buf.code_action, 'Suggest')
+leader_map("n", "mf", vim.lsp.buf.format, "Format")
+leader_map("n", "mr", vim.lsp.buf.rename, "Rename")
+leader_map("n", "ms", vim.lsp.buf.code_action, "Suggest")
 
 -- Set up mappings for extracting.
 --
 -- These mappings should _not_ use "<Cmd>" and "<CR>" because a name needs to be
 -- typed in before executing this command, and "<Cmd>" cannot be used unless
 -- "<CR>" is also used.
-leader_map('x', 'mef', ':Refactor extract ', 'Function')
-leader_map('x', 'mev', ':Refactor extract_var ', 'Variable')
+leader_map("x", "mef", ":Refactor extract ", "Function")
+leader_map("x", "mev", ":Refactor extract_var ", "Variable")
 
 -- Set up mappings for inlining.
-leader_map( 'n', 'mif', '<Cmd>Refactor inline_func<CR>', 'Function')
-leader_map({ 'n', 'x' }, 'miv', '<Cmd>Refactor inline_var<CR>', 'Variable')
+leader_map("n", "mif", "<Cmd>Refactor inline_func<CR>", "Function")
+leader_map({ "n", "x" }, "miv", "<Cmd>Refactor inline_var<CR>", "Variable")
 
 ------------
 -- Neovim --
 ------------
 
-leader_map('n', 'nr', vim.cmd.Reconfigure, 'Reconfigure')
+leader_map("n", "nr", vim.cmd.Reconfigure, "Reconfigure")
 
 ----------
 -- Open --
 ----------
 
-leader_map('n', 'osh', vim.cmd.OpenScratch, 'Horizontal')
-leader_map('n', 'osv', vim.cmd.OpenVScratch, 'Vertical')
+leader_map("n", "osh", vim.cmd.OpenScratch, "Horizontal")
+leader_map("n", "osv", vim.cmd.OpenVScratch, "Vertical")
 
 ----------
 -- Show --
 ----------
 
-leader_map('n', 'sd', vim.lsp.buf.hover, 'Documentation')
-leader_map('n', 'si', vim.lsp.buf.incoming_calls, 'Incoming calls')
-leader_map('n', 'sm', vim.diagnostic.open_float, 'Message')
-leader_map('n', 'sp', vim.lsp.buf.implementation, 'Im(p)lementation')
-leader_map('n', 'so', vim.lsp.buf.outgoing_calls, 'Outgoing calls')
-leader_map('n', 'sr', vim.lsp.buf.references, 'References')
-leader_map('n', 'ss', vim.lsp.buf.signature_help, 'Signature')
+leader_map("n", "sd", vim.lsp.buf.hover, "Documentation")
+leader_map("n", "si", vim.lsp.buf.incoming_calls, "Incoming calls")
+leader_map("n", "sm", vim.diagnostic.open_float, "Message")
+leader_map("n", "sp", vim.lsp.buf.implementation, "Im(p)lementation")
+leader_map("n", "so", vim.lsp.buf.outgoing_calls, "Outgoing calls")
+leader_map("n", "sr", vim.lsp.buf.references, "References")
+leader_map("n", "ss", vim.lsp.buf.signature_help, "Signature")
 
 -- Set up mappings for showing type hierarchy.
 leader_map(
-  'n',
-  'stj',
+  "n",
+  "stj",
   '<Cmd>vim.lsp.buf.typehierarchy("subtypes")<CR>',
-  'Subtypes'
+  "Subtypes"
 )
 leader_map(
-  'n',
-  'stk',
-  '<Cmd>vim.lsp.buf.typehierarchy("supertypes")<CR>' ,
-  'Supertypes'
+  "n",
+  "stk",
+  '<Cmd>vim.lsp.buf.typehierarchy("supertypes")<CR>',
+  "Supertypes"
 )
 
 ---------
@@ -188,30 +183,30 @@ leader_map(
 
 for number = 1, 9 do
   leader_map(
-    'n',
-    string.format('t%d', number),
-    string.format('<Cmd>tabnext %d<CR>', number),
-    string.format('Tab %d', number)
+    "n",
+    string.format("t%d", number),
+    string.format("<Cmd>tabnext %d<CR>", number),
+    string.format("Tab %d", number)
   )
 end
 
-leader_map('n', 't$', vim.cmd.tablast, 'Last')
-leader_map('n', 't0', vim.cmd.tabfirst, 'First')
-leader_map('n', 'tc', vim.cmd.tabclose, 'Close')
-leader_map('n', 'te', vim.cmd.tabonly, 'Exclusive (close all others)')
-leader_map('n', 'th', vim.cmd.tabprevious, 'Left')
-leader_map('n', 'tl', vim.cmd.tabnext, 'Right')
-leader_map('n', 'tn', vim.cmd.tabnew, 'New')
+leader_map("n", "t$", vim.cmd.tablast, "Last")
+leader_map("n", "t0", vim.cmd.tabfirst, "First")
+leader_map("n", "tc", vim.cmd.tabclose, "Close")
+leader_map("n", "te", vim.cmd.tabonly, "Exclusive (close all others)")
+leader_map("n", "th", vim.cmd.tabprevious, "Left")
+leader_map("n", "tl", vim.cmd.tabnext, "Right")
+leader_map("n", "tn", vim.cmd.tabnew, "New")
 
 -- Set up mappings for the "Tab move" submode.
-leader_map('n', 'tm$', '<Cmd>tabmove $<CR>', 'Last')
-leader_map('n', 'tm0', '<Cmd>tabmove 0<CR>', 'First')
-leader_map('n', 'tmh', '<Cmd>-tabmove<CR>', 'Left')
-leader_map('n', 'tml', '<Cmd>+tabmove<CR>', 'Right')
+leader_map("n", "tm$", "<Cmd>tabmove $<CR>", "Last")
+leader_map("n", "tm0", "<Cmd>tabmove 0<CR>", "First")
+leader_map("n", "tmh", "<Cmd>-tabmove<CR>", "Left")
+leader_map("n", "tml", "<Cmd>+tabmove<CR>", "Right")
 
 -----------
 -- Utils --
 -----------
 
-leader_map('n', 'un', vim.cmd.Neogit, 'Neogit')
-leader_map('n', 'uu', vim.cmd.MundoToggle, 'Undo')
+leader_map("n", "un", vim.cmd.Neogit, "Neogit")
+leader_map("n", "uu", vim.cmd.MundoToggle, "Undo")

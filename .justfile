@@ -33,11 +33,7 @@ sh-format:
 [doc('Lint Lua files.')]
 lua-lint:
   stylua --allow-hidden --check {{lua-paths}}
-  @echo 'INFO: Some Lua files in "$XDG_CONFIG_HOME/nvim" are being ignored.'
-  @echo 'INFO: Remove this reminder when they are no longer being ignored.'
 
 [doc('Format Lua files.')]
 lua-format:
   stylua --allow-hidden {{lua-paths}}
-  @echo 'INFO: Some Lua files in "$XDG_CONFIG_HOME/nvim" are being ignored.'
-  @echo 'INFO: Remove this reminder when they are no longer being ignored.'
