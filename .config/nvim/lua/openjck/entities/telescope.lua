@@ -1,17 +1,17 @@
 local exports = {}
 
-local builtin = require('telescope.builtin')
+local builtin = require("telescope.builtin")
 
 function exports.dotfiles()
   builtin.find_files({
-    prompt_title = 'dotfiles',
+    prompt_title = "dotfiles",
     find_command = {
-      'bash',
-      '-c',
+      "bash",
+      "-c",
       [[
         vcsh-list-all-files
       ]],
-    }
+    },
   })
 end
 
