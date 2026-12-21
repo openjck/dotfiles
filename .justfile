@@ -21,19 +21,19 @@ lint: sh-lint lua-lint
 [doc('Format all supported dotfiles.')]
 format: sh-format lua-format
 
-[doc('Lint shell-related dotfiles.')]
+[doc('Lint shell dotfiles.')]
 sh-lint:
   shfmt --list ${SHFMT_FORMATTING_FLAGS} {{sh-paths}}
   vcsh-shellcheck
 
-[doc('Format shell-related dotfiles.')]
+[doc('Format shell dotfiles.')]
 sh-format:
   shfmt --write --list ${SHFMT_FORMATTING_FLAGS} {{sh-paths}}
 
-[doc('Lint Lua files.')]
+[doc('Lint Lua dotfiles.')]
 lua-lint:
   stylua --allow-hidden --check {{lua-paths}}
 
-[doc('Format Lua files.')]
+[doc('Format Lua dotfiles.')]
 lua-format:
   stylua --allow-hidden {{lua-paths}}
